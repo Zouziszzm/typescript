@@ -136,3 +136,7 @@ A future `@statics/cli` installer will consume `registry.json` manifests to inst
 - **`compatibility`**: Verifies whether the consumer project satisfies framework (e.g. React / Next.js) and styling requirements (e.g. Tailwind CSS).
 - **`version`**: Supports semver version tracking and upgrade checks.
 
+
+<!-- portfolio-jp
+**Statics**は、React 19とNext.js App Routerで構築された、軽量で高パフォーマンスなアニメーション・モーションコンポーネントのレジストリ＆インタラクティブプレイグラウンドです。
+-->
