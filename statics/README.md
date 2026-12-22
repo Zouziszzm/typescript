@@ -1,3 +1,19 @@
+---
+title: Statics
+subtext: Private registry of performant animation and motion components with a Next.js Playground.
+order: 4
+portfolioMode: summary
+date: Nov 2026
+stack: [Next.js, TypeScript, Tailwind CSS, React]
+extent: [Develop]
+contribution: Solo Developer
+category: Personal
+images:
+  - https://raw.githubusercontent.com/Zouziszzm/typescript/main/statics/screenshots/01-playground-index.png
+  - https://raw.githubusercontent.com/Zouziszzm/typescript/main/statics/screenshots/02-gooey-text-morph.png
+  - https://raw.githubusercontent.com/Zouziszzm/typescript/main/statics/screenshots/03-fluid-mask-reveal.png
+---
+
 # Statics
 
 **Statics** is a private, GitHub-hosted repository and registry of performant animation and motion components (inspired by React Bits and Aceternity UI), paired with a Next.js Playground to preview, inspect, and test them.
