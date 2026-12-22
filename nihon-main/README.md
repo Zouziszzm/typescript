@@ -45,3 +45,7 @@ pnpm lint
 Character data lives in `src/store/` (`kana-data.json`, `kanji-data.json`, `dictionary.json`). TTS is served through a Next.js API route at `/api/tts`.
 
 > This application is actively under construction — features are being added incrementally.
+
+<!-- portfolio-jp
+**Nihon**は、Next.js App RouterとTypeScriptで構築された日本語学習Webアプリケーションです。ひらがな・カタカナの習得から漢字学習まで、シンプルで集中しやすいインターフェースでインタラクティブに練習できます。
+-->
