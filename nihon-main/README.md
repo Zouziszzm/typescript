@@ -8,6 +8,9 @@ stack: [Next.js, TypeScript, Tailwind CSS, GSAP]
 extent: [Develop]
 contribution: Solo Developer
 category: Personal
+images:
+  - https://raw.githubusercontent.com/Zouziszzm/typescript/main/nihon-main/screenshots/01-kana-view.png
+  - https://raw.githubusercontent.com/Zouziszzm/typescript/main/nihon-main/screenshots/02-kanji-view.png
 ---
 
 # Nihon (日本)
