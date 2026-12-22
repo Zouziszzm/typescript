@@ -3,6 +3,7 @@ title: Conrad Reader
 subtext: A brutalist PWA novel reader — EPUB, PDF, MOBI, and TXT with offline library, progress tracking, and built-in dictionary.
 order: 2
 portfolioMode: summary
+show: false
 date: May 2026
 stack: [Next.js, TypeScript, IndexedDB, PWA]
 extent: [Develop]
