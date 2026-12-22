@@ -11,7 +11,6 @@ category: Personal
 images:
   - https://raw.githubusercontent.com/Zouziszzm/typescript/main/statics/screenshots/01-playground-index.png
   - https://raw.githubusercontent.com/Zouziszzm/typescript/main/statics/screenshots/02-gooey-text-morph.png
-  - https://raw.githubusercontent.com/Zouziszzm/typescript/main/statics/screenshots/03-fluid-mask-reveal.png
 ---
 
 # Statics
