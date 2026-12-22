@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "staff-strip-carousel",
+  "title": "Staff Strip Carousel",
+  "slug": "staff-strip-carousel",
+  "category": "full-cop",
+  "description": "Full-viewport horizontal strip-scroll carousel inspired by mariavasilyeva.com featuring an 8-line architectural staff grid, center playhead with proximity-driven collage bloom and scatter physics, inertia wheel/drag scrolling, and a clip-path project picker drawer.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind", "css-modules"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "styles.module.css",
+      "type": "style"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

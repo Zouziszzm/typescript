@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "curtain-hover-reveal",
+  "title": "Curtain Clip Reveal",
+  "slug": "curtain-hover-reveal",
+  "category": "image-revelas",
+  "description": "GSAP expo.out curtain wipe entrance paired with directional clip-path inset detail reveal, smooth image scale, and dual-layer rolling hover captions.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap", "css"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "stager-roll-proj",
+  "title": "Stagger Strip List",
+  "slug": "stager-roll-proj",
+  "category": "showcase",
+  "description": "Editorial numbered project showcase list featuring a continuous rolling diagonal-stripe hover track, staggered clip-path thumbnail strip reveal, and an interactive Tweak Station.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom", "svg"],
+    "styling": ["styled-components", "tailwind"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": ["styled-components"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/styles.ts",
+      "type": "style"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

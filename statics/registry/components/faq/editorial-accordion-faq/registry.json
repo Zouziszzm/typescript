@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "editorial-accordion-faq",
+  "title": "Editorial Accordion FAQ",
+  "slug": "editorial-accordion-faq",
+  "category": "faq",
+  "description": "Two-column editorial FAQ accordion with scaleY bottom-origin background wipe on hover/active, vertical arrow flip, and GSAP height reveal.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap", "css"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

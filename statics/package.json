@@ -1,0 +1,35 @@
+{
+  "name": "statics",
+  "private": true,
+  "packageManager": "pnpm@12.9.1",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "tsx scripts/generate-registry.ts && pnpm --filter @statics/playground dev",
+    "build": "tsx scripts/generate-registry.ts && pnpm validate && pnpm --filter @statics/playground build",
+    "lint": "eslint .",
+    "validate": "tsx scripts/validate-registry.ts",
+    "catalogue": "tsx scripts/generate-catalogue.ts"
+  },
+  "overrides": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.13.9",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "eslint": "^9.21.0",
+    "eslint-config-next": "16.4.6",
+    "js-yaml": "^4.1.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

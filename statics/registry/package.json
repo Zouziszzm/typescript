@@ -1,0 +1,26 @@
+{
+  "name": "@statics/registry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./categories.json": "./categories.json",
+    "./components/*": "./components/*"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/styled-components": "^5.1.36",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "typescript": "^5.8.2"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "styled-components": "^6.6.0"
+  }
+}

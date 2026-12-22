@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "hairline-progress-preloader",
+  "title": "Hairline Progress Preloader",
+  "slug": "hairline-progress-preloader",
+  "category": "preloaders",
+  "description": "4-column editorial preloader with a 1px horizontal progress track, leading inverted 000% badge, live asset path cycling, and GSAP word-masked transition into a 16:9 hero stage.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl", "canvas", "dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/webgl-reveal.ts",
+      "type": "shader"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

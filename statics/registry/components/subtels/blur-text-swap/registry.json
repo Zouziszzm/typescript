@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "blur-text-swap",
+  "title": "Blur Text Swap",
+  "slug": "blur-text-swap",
+  "category": "subtels",
+  "description": "Two-phase optical blur-out and slow focus-resolve text transition synced to image changes, inspired by huyml.co.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap", "css"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/blur-text.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

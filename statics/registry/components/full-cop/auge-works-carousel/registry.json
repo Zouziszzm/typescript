@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "auge-works-carousel",
+  "title": "Auge Works Carousel",
+  "slug": "auge-works-carousel",
+  "category": "full-cop",
+  "description": "Full-screen infinite vertical WebGL2 works index inspired by auge-xp.com/works, featuring alternating light/dark curtain wipes, 2-slot center hero media reveal, curved thumbnail rail, staggered row expansion, scramble typography, and vertical velocity bow distortion.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl", "dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/webgl-surface.ts",
+      "type": "shader"
+    },
+    {
+      "path": "parts/text-animations.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/use-works-controller.ts",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

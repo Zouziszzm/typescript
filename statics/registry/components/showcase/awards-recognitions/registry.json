@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "awards-recognitions",
+  "title": "Awards & Recognitions",
+  "slug": "awards-recognitions",
+  "category": "showcase",
+  "description": "Interactive awards and recognitions index with directional clip-path certificate wipes, scale transitions, and z-index stacking on hover inspired by bleibtgleich.dev.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap", "css"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

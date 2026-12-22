@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "blur-scramble-reveal",
+  "title": "Blur Scramble Reveal",
+  "slug": "blur-scramble-reveal",
+  "category": "text-animation",
+  "description": "Oimachi-inspired scroll-triggered text reveal combining a staggered line-by-line blur-to-clear fade (filter: blur(10px) -> blur(0px)) with a simultaneous 4-step alphanumeric character scramble on every second character, preserving inline serif-italic spans.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap", "css"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

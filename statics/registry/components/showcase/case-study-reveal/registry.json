@@ -1,0 +1,58 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "case-study-reveal",
+  "title": "Case Study Reveal",
+  "slug": "case-study-reveal",
+  "category": "showcase",
+  "description": "Editorial case-study showcase inspired by brandonyasin.com: clicking a case fades sibling cards out, FLIP-transitions the selected poster into a 14-column hero grid, and reveals the editorial overview statement on scroll.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/animations.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/use-smooth-scroll.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/gallery-view.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/case-detail-view.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/header-bar.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "latest-updates-hover",
+  "title": "Latest Updates Hover",
+  "slug": "latest-updates-hover",
+  "category": "showcase",
+  "description": "Editorial updates list inspired by lpas.com featuring title indent on hover, dual-arrow pill expansion, and a cursor-tracking chamfered floating image stack with GSAP curtain-wipe reveals.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind", "css-modules"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "styles.module.css",
+      "type": "style"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/arrow-pill.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

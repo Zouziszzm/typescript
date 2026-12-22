@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "ring-unfold-slider",
+  "title": "Ring Unfold Slider",
+  "slug": "ring-unfold-slider",
+  "category": "slider",
+  "description": "CSS 3D cylindrical ring showcase, horizontal parallax slider, and vertical index list featuring an 8px-to-240px small-to-full 3D ring unfold intro, velocity skew deformation, 2-axis drag tilt, and seamless 3D mode morphing.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom", "svg"],
+    "styling": ["tailwind", "css"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

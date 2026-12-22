@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "slint-roller-nav",
+  "title": "Roller Drawer Nav",
+  "slug": "slint-roller-nav",
+  "category": "nav",
+  "description": "Brutalist collapsible navigation box with GSAP drawer expansion, stroke-drawn corner arrows, and a continuously rolling horizontal barber-pole slanted stripe bar.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["styled-components", "tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap", "styled-components"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/header-styles.ts",
+      "type": "style"
+    },
+    {
+      "path": "parts/drawer-styles.ts",
+      "type": "style"
+    },
+    {
+      "path": "parts/icons.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

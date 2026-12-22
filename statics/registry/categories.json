@@ -1,0 +1,58 @@
+[
+  {
+    "id": "setups",
+    "name": "Setups"
+  },
+  {
+    "id": "nav",
+    "name": "Nav"
+  },
+  {
+    "id": "three-d",
+    "name": "3D & WebGL"
+  },
+  {
+    "id": "slider",
+    "name": "Slider"
+  },
+  {
+    "id": "preloaders",
+    "name": "Preloaders"
+  },
+  {
+    "id": "showcase",
+    "name": "Showcase"
+  },
+  {
+    "id": "image-revelas",
+    "name": "Image Reveals"
+  },
+  {
+    "id": "text-animation",
+    "name": "Text Animation"
+  },
+  {
+    "id": "footer",
+    "name": "Footer"
+  },
+  {
+    "id": "faq",
+    "name": "FAQ"
+  },
+  {
+    "id": "page-transition",
+    "name": "Page Transition"
+  },
+  {
+    "id": "full-cop",
+    "name": "Full Cop"
+  },
+  {
+    "id": "subtels",
+    "name": "Subtles"
+  },
+  {
+    "id": "layout",
+    "name": "Layout"
+  }
+]

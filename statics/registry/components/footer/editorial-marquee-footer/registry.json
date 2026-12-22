@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "editorial-marquee-footer",
+  "title": "Marquee Index Footer",
+  "slug": "editorial-marquee-footer",
+  "category": "footer",
+  "description": "4-column editorial studio footer featuring dual-layer rolling hover links, sliding underlines, redrawing credit underline, and an oversized continuous marquee.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom", "svg"],
+    "styling": ["css-modules", "tailwind"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/styles.module.css",
+      "type": "style"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

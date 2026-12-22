@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js build artifacts
+.next/
+out/
+next-env.d.ts
+
+# Generated registry (generated before dev/build, excluded from git)
+apps/playground/lib/registry.generated.ts
+
+# Logs & cache
+*.log
+*.tsbuildinfo
+.turbo/
+.cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Private build prompt
+plan.md
+comp-plan.md
+

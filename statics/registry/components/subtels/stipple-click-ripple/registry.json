@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "stipple-click-ripple",
+  "title": "Stipple Click Ripple Ground",
+  "slug": "stipple-click-ripple",
+  "category": "subtels",
+  "description": "Full-viewport WebGL2 interactive paper ground where clicking anywhere spawns an expanding 45-degree halftone stipple ring with a Gaussian wavefront, comet tail decay, and pointer wake.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl"],
+    "styling": ["tailwind"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/webgl-ripple.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "torn-paper-veil-preloader",
+  "title": "Torn-Paper Veil Preloader",
+  "slug": "torn-paper-veil-preloader",
+  "category": "preloaders",
+  "description": "Print-shop WebGL2 torn-paper curtain preloader with a stepped right-edge climbing odometer (0 to 100), procedural cotton pulp fibers, deckle rim shading, and 45-degree halftone screen.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl", "canvas", "dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/webgl-veil.ts",
+      "type": "shader"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

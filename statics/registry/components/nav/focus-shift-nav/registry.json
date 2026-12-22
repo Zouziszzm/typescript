@@ -1,0 +1,54 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "focus-shift-nav",
+  "title": "Focus Shift Nav",
+  "slug": "focus-shift-nav",
+  "category": "nav",
+  "description": "Architectural navigation bar inspired by lpas.com featuring a GSAP-animated 5-segment focus switcher pill, morphing two-line Menu/Close button, and a full-screen frosted overlay with blur-to-sharp entrance and sibling-blur hover interactions.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind", "css-modules"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "styles.module.css",
+      "type": "style"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/markets-pill.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/menu-button.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/dropdown-overlay.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

@@ -1,0 +1,56 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "gooey-text-morph",
+  "title": "Gooey Text Morph",
+  "slug": "gooey-text-morph",
+  "category": "text-animation",
+  "description": "SVG feGaussianBlur + feColorMatrix gooey liquid text morph reveal and tab-switching transition inspired by bleibtgleich.dev.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": [
+      "react",
+      "next"
+    ],
+    "rendering": [
+      "client"
+    ],
+    "renderer": [
+      "dom"
+    ],
+    "styling": [
+      "tailwind"
+    ],
+    "animation": [
+      "gsap",
+      "css"
+    ]
+  },
+  "dependencies": {
+    "production": [
+      "gsap"
+    ],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

@@ -1,0 +1,388 @@
+.navRoot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 50;
+  pointer-events: none;
+}
+
+.navRootContained {
+  position: absolute;
+}
+
+.topBar {
+  position: relative;
+  z-index: 60;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .topBar {
+    padding: 24px 40px;
+  }
+}
+
+.logoLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+  color: #ffffff;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.topBarItems {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: auto;
+}
+
+.marketsMenu {
+  display: flex;
+  align-items: center;
+}
+
+.marketsPrompt {
+  display: none;
+  font-size: 13px;
+  line-height: 1.3;
+  white-space: nowrap;
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .marketsPrompt {
+    display: inline-block;
+  }
+}
+
+.marketsWrapper {
+  display: grid;
+  height: 29px;
+  padding: 4px;
+  margin: 0 10px;
+  width: 218px;
+  border-radius: 6px;
+  background: rgba(14, 14, 14, 0.6);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  box-sizing: border-box;
+  list-style: none;
+}
+
+.marketsItem {
+  list-style: none;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.marketsItem:first-of-type {
+  border-radius: 4px 0 0 4px;
+}
+
+.marketsItem:last-of-type {
+  border-radius: 0 4px 4px 0;
+}
+
+.marketsItemLink {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.marketsItemTitle {
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1;
+  opacity: 0;
+  transition: opacity 0.15s ease-in-out;
+}
+
+.marketsItem[data-market-state='active'] .marketsItemTitle {
+  opacity: 1;
+  transition: opacity 0.3s ease-in-out;
+  transition-delay: 0.3s;
+}
+
+.menuButton {
+  padding: 0 7px 0 0;
+  border-radius: 6px;
+  background: rgba(14, 14, 14, 0.6);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  color: #ffffff;
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  cursor: pointer;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    padding 0.2s ease;
+}
+
+.menuButton[data-open='true'] {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+.menuButtonText {
+  background-color: #262626;
+  color: #ffffff;
+  height: 24px;
+  margin-left: 3px;
+  margin-right: 5px;
+  padding: 0 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menuLineSvg {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
+
+.dropDown {
+  position: fixed;
+  left: 0;
+  top: 100vh;
+  width: 100%;
+  min-height: 100dvh;
+  max-height: 100dvh;
+  background: rgba(14, 14, 14, 0.58);
+  backdrop-filter: blur(28px) saturate(140%);
+  -webkit-backdrop-filter: blur(28px) saturate(140%);
+  color: #ffffff;
+  z-index: 55;
+  pointer-events: auto;
+  overflow-y: auto;
+  display: none;
+  grid-template-rows: auto 1fr;
+  padding: 0 24px 40px;
+  box-sizing: border-box;
+}
+
+.dropDownContained {
+  position: absolute;
+  top: 100%;
+  min-height: 100%;
+  max-height: 100%;
+}
+
+@media (min-width: 768px) {
+  .dropDown {
+    padding: 0 40px 48px;
+  }
+}
+
+.dropDownLine {
+  width: 100%;
+  height: 92px;
+  border-bottom: 1px solid rgb(255, 255, 255);
+  opacity: 0.3;
+  position: sticky;
+  top: 0;
+}
+
+@media (min-width: 1280px) {
+  .dropDownLine {
+    height: 112px;
+  }
+}
+
+.dropDownInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-top: 32px;
+  min-height: calc(100dvh - 150px);
+}
+
+.dropDownGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+}
+
+@media (min-width: 768px) {
+  .dropDownGrid {
+    grid-template-columns: 1.25fr 1fr;
+    gap: 48px;
+  }
+}
+
+.sectionHeading {
+  font-size: 13px;
+  font-weight: 600;
+  color: #8a8a8a;
+  margin-bottom: 14px;
+  list-style: none;
+}
+
+.mainMenuList,
+.subMenuList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mainMenuWrapper {
+  width: fit-content;
+  margin-bottom: 8px;
+}
+
+.mainMenuItem {
+  display: inline-flex;
+  align-items: center;
+  font-size: clamp(30px, 24px + 1.6vw, 48px);
+  line-height: 1.12;
+  color: #ffffff;
+  text-decoration: none;
+  transition:
+    filter 0.3s ease,
+    opacity 0.3s ease;
+}
+
+.mainMenuItem::before {
+  content: '';
+  width: 0;
+  height: 0;
+  border-radius: 50%;
+  background: #ffffff;
+  display: block;
+  transition: all 0.3s ease;
+}
+
+.mainMenuWrapper[data-current='true'] .mainMenuItem::before {
+  width: 6px;
+  height: 6px;
+  margin-right: 12px;
+}
+
+@media (min-width: 768px) {
+  .mainMenuWrapper[data-blurred='true'] .mainMenuItem {
+    filter: blur(2px);
+    opacity: 0.65;
+  }
+}
+
+.subMenuGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.subMenuWrapper {
+  width: fit-content;
+  margin-bottom: 6px;
+}
+
+.subMenuItem {
+  display: inline-flex;
+  align-items: center;
+  font-size: clamp(20px, 16px + 0.6vw, 26px);
+  line-height: 1.3;
+  color: #ffffff;
+  text-decoration: none;
+  transition:
+    filter 0.3s ease,
+    opacity 0.3s ease;
+}
+
+@media (min-width: 768px) {
+  .subMenuWrapper[data-blurred='true'] .subMenuItem {
+    filter: blur(2px);
+    opacity: 0.65;
+  }
+}
+
+.dropDownFooter {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.socialGroup {
+  display: flex;
+  flex-direction: row;
+  gap: 24px;
+}
+
+.buttonLine {
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-flex;
+  flex-direction: column;
+  width: fit-content;
+  font-size: 14px;
+}
+
+.buttonLineTrack {
+  margin-top: 3px;
+  width: 100%;
+  position: relative;
+  height: 1px;
+  overflow: hidden;
+}
+
+.buttonLineOne,
+.buttonLineTwo {
+  position: absolute;
+  inset: 0;
+  height: 1px;
+  width: 100%;
+  background-color: #ffffff;
+}
+
+.buttonLineTwo {
+  transform: translateX(-105%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .buttonLine:hover .buttonLineOne {
+    transform: translateX(105%);
+    transition: transform 0.3s ease;
+  }
+
+  .buttonLine:hover .buttonLineTwo {
+    transform: translateX(0);
+    transition: transform 0.3s 0.2s ease;
+  }
+}
+
+.contactGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+}

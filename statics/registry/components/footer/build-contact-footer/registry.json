@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "build-contact-footer",
+  "title": "Build Contact Footer",
+  "slug": "build-contact-footer",
+  "category": "footer",
+  "description": "Full-page editorial contact section with stacked perspective 'BUILD' typography where the 'I' detaches on scroll, rotates 90 degrees, and morphs into a clickable 'CONTACT US' button.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom", "svg"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/build-graphic.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

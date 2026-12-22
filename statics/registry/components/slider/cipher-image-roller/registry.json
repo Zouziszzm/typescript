@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "cipher-image-roller",
+  "title": "Cipher Image Roller",
+  "slug": "cipher-image-roller",
+  "category": "slider",
+  "description": "Interactive WebGL2 elliptical image roller slider inspired by cipher.tv, featuring a -22° tilted orbital ring, velocity-driven GLSL tangential wave bending, RGB chromatic shift, inner image parallax, and click-to-focus inspection.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl", "canvas", "dom"],
+    "styling": ["tailwind"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/webgl-roller.ts",
+      "type": "shader"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

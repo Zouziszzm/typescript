@@ -1,0 +1,46 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "spatial-tile-nav",
+  "title": "Spatial Tile Nav",
+  "slug": "spatial-tile-nav",
+  "category": "nav",
+  "description": "Spatial page-tile navigation inspired by brandonyasin.com that scales and clips the active viewport into a live card while fanning out the sibling route preview tile over an olive-taupe backdrop.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/icons.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/header-bar.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

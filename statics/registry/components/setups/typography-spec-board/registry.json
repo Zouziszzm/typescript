@@ -1,0 +1,53 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "typography-spec-board",
+  "title": "Type Spec Board",
+  "slug": "typography-spec-board",
+  "category": "setups",
+  "description": "Interactive typography token composition board with fluid clamp, modular ratio scaling, multi-unit conversions (px, rem, em, %), and exportable design.md specifications.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/tokens.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/google-fonts.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/google-font-picker.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/typography-math.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/ui-primitives.tsx",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  }
+}

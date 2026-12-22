@@ -1,0 +1,50 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "auge-webgl-gallery",
+  "title": "Auge WebGL Gallery",
+  "slug": "auge-webgl-gallery",
+  "category": "full-cop",
+  "description": "Full-screen infinite horizontal WebGL2 project gallery inspired by auge-xp.com, featuring staircase card height interpolation, inner image parallax, velocity-driven screen-space bow distortion, pointer lens, click pulse ripple, and a high z-index Back button.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl", "dom"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/webgl-surface.ts",
+      "type": "shader"
+    },
+    {
+      "path": "parts/text-animations.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/use-carousel-controller.ts",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

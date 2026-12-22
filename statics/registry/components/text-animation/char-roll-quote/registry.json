@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "char-roll-quote",
+  "title": "Character Roll Quote",
+  "slug": "char-roll-quote",
+  "category": "text-animation",
+  "description": "Editorial mixed-typography display quote where individual characters randomly roll vertically inside clipped slot-reel tracks using GSAP.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom"],
+    "styling": ["tailwind", "css-modules"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/styles.module.css",
+      "type": "style"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

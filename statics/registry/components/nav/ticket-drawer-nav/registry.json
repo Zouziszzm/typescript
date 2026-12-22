@@ -1,0 +1,38 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "ticket-drawer-nav",
+  "title": "Ticket Drawer Nav",
+  "slug": "ticket-drawer-nav",
+  "category": "nav",
+  "description": "Floating top-right navigation trigger that opens a GSAP-staggered dark translucent menu drawer paired with a collapsible stack of notched news ticket cards.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["dom", "svg"],
+    "styling": ["tailwind"],
+    "animation": ["gsap"]
+  },
+  "dependencies": {
+    "production": ["gsap"],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

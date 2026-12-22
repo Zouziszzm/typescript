@@ -1,0 +1,42 @@
+{
+  "$schema": "../../../../schemas/component.schema.json",
+  "name": "fluid-mask-reveal",
+  "title": "Fluid Mask Reveal",
+  "slug": "fluid-mask-reveal",
+  "category": "three-d",
+  "description": "Full-page WebGL2 RGBA16F ping-pong fluid simulation that carves an organic liquid reveal through a surface mask on mouse movement to expose an underlying image, inspired by bleibtgleich.dev.",
+  "version": "1.0.0",
+  "compatibility": {
+    "framework": ["react", "next"],
+    "rendering": ["client"],
+    "renderer": ["webgl"],
+    "styling": ["tailwind"],
+    "animation": ["css"]
+  },
+  "dependencies": {
+    "production": [],
+    "dev": []
+  },
+  "files": [
+    {
+      "path": "component.tsx",
+      "type": "component"
+    },
+    {
+      "path": "parts/types.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/data.ts",
+      "type": "helper"
+    },
+    {
+      "path": "parts/tweak-station.tsx",
+      "type": "helper"
+    }
+  ],
+  "preview": {
+    "type": "component"
+  },
+  "downloadable": true
+}

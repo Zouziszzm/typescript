@@ -1,0 +1,112 @@
+import type {
+  EdgeNavSection,
+  EdgeNavTheme,
+  EdgeStaggerNavConfig,
+} from './types';
+
+export const EDGE_NAV_THEMES: EdgeNavTheme[] = [
+  {
+    id: 'paper',
+    label: 'Paper',
+    bg: '#f6f4ef',
+    tileBg: '#ffffff',
+    tileHoverBg: '#ebe7de',
+    text: '#121211',
+    muted: '#73706b',
+    border: 'rgba(18, 18, 17, 0.12)',
+    pillBg: '#121211',
+    pillText: '#f6f4ef',
+  },
+  {
+    id: 'obsidian',
+    label: 'Obsidian',
+    bg: '#0c0c0c',
+    tileBg: '#151514',
+    tileHoverBg: '#20201e',
+    text: '#f5f4f0',
+    muted: '#8d8c86',
+    border: 'rgba(245, 244, 240, 0.14)',
+    pillBg: '#f5f4f0',
+    pillText: '#0c0c0c',
+  },
+  {
+    id: 'cobalt',
+    label: 'Cobalt',
+    bg: '#0b1833',
+    tileBg: '#102145',
+    tileHoverBg: '#162d5e',
+    text: '#eef4ff',
+    muted: '#8ba7d9',
+    border: 'rgba(140, 170, 224, 0.2)',
+    pillBg: '#eef4ff',
+    pillText: '#0b1833',
+  },
+];
+
+export const DEFAULT_EDGE_NAV_CONFIG: EdgeStaggerNavConfig = {
+  heightMode: 'staggered',
+  panelHeightPx: 320,
+  openDuration: 0.65,
+  closeDuration: 0.45,
+  stagger: 0.04,
+  theme: EDGE_NAV_THEMES[0],
+};
+
+export const EDGE_NAV_SECTIONS: EdgeNavSection[] = [
+  {
+    id: 'index',
+    index: '01',
+    label: 'Index',
+    href: '#index',
+    meta: 'Overview',
+    heightPct: 100,
+  },
+  {
+    id: 'components',
+    index: '02',
+    label: 'Components',
+    href: '#components',
+    meta: 'Registry 24',
+    heightPct: 91,
+  },
+  {
+    id: 'motion',
+    index: '03',
+    label: 'Motion',
+    href: '#motion',
+    meta: 'GSAP & CSS',
+    heightPct: 82,
+  },
+  {
+    id: 'webgl',
+    index: '04',
+    label: 'WebGL',
+    href: '#webgl',
+    meta: 'Shaders',
+    heightPct: 73,
+  },
+  {
+    id: 'archive',
+    index: '05',
+    label: 'Archive',
+    href: '#archive',
+    meta: '2022–2026',
+    heightPct: 64,
+  },
+  {
+    id: 'notes',
+    index: '06',
+    label: 'Notes',
+    href: '#notes',
+    meta: 'Field Log',
+    heightPct: 55,
+  },
+  {
+    id: 'contact',
+    index: '07',
+    label: 'Contact',
+    href: '#contact',
+    meta: 'Studio',
+    heightPct: 46,
+  },
+];

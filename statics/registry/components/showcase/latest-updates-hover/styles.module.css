@@ -1,0 +1,247 @@
+.section {
+  position: relative;
+  width: 100%;
+  color: #262626;
+}
+
+.heading {
+  font-size: clamp(24px, 18px + 0.8vw, 28px);
+  font-weight: 400;
+  line-height: 1.3;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgb(214, 214, 214);
+}
+
+.list {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.listItem {
+  border-bottom: 1px solid rgb(214, 214, 214);
+  padding: 15px 0;
+  cursor: pointer;
+  will-change: transform;
+}
+
+.listLink {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    'title button'
+    'excerpt button'
+    'date button';
+  align-items: center;
+  gap: 4px 16px;
+  text-decoration: none;
+  color: inherit;
+}
+
+@media (min-width: 900px) {
+  .listLink {
+    grid-template-columns: minmax(220px, 1.15fr) minmax(240px, 1.45fr) 110px auto;
+    grid-template-areas: 'title excerpt date button';
+    gap: 0 24px;
+  }
+}
+
+.itemTitle {
+  grid-area: title;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #262626;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: padding-left 0.3s cubic-bezier(0, 0, 0.13, 0.99);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .listItem:hover .itemTitle {
+    padding-left: 20px;
+  }
+}
+
+.itemExcerpt {
+  grid-area: excerpt;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: #747474;
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
+
+.itemDate {
+  grid-area: date;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #262626;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (min-width: 900px) {
+  .itemDate {
+    text-align: right;
+    padding-right: 16px;
+  }
+}
+
+.itemButton {
+  grid-area: button;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.buttonArrow {
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: #262626;
+  background-color: transparent;
+  width: fit-content;
+  height: 27px;
+  z-index: 10;
+}
+
+.buttonTitle {
+  font-size: 14px;
+  line-height: 1.2;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgb(214, 214, 214);
+  white-space: nowrap;
+}
+
+.buttonArrowCircle {
+  border-radius: 50%;
+  width: 27px;
+  height: 27px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid rgb(224, 224, 224);
+  overflow: hidden;
+  position: relative;
+  transition:
+    width 0.3s cubic-bezier(0, 0, 0.13, 0.99),
+    border-radius 0.3s cubic-bezier(0, 0, 0.13, 0.99);
+}
+
+.arrowIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  pointer-events: none;
+  transition: transform 0.25s ease;
+}
+
+.arrowOne {
+  transform: translate(-50%, -50%);
+}
+
+.arrowTwo {
+  transform: translate(calc(-50% - 28px), -50%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .listItem:hover .buttonArrowCircle,
+  .ctaLink:hover .buttonArrowCircle {
+    width: 37px;
+    border-radius: 13.5px;
+  }
+
+  .listItem:hover .arrowOne,
+  .ctaLink:hover .arrowOne {
+    transform: translate(calc(-50% + 28px), -50%);
+    transition: transform 0.3s ease;
+  }
+
+  .listItem:hover .arrowTwo,
+  .ctaLink:hover .arrowTwo {
+    transform: translate(-50%, -50%);
+    transition: transform 0.3s 0.25s ease;
+  }
+}
+
+.imageContainer {
+  position: absolute;
+  width: 330px;
+  height: 210px;
+  left: 40%;
+  top: 0;
+  pointer-events: none;
+  overflow: hidden;
+  visibility: hidden;
+  opacity: 0;
+  will-change: transform, opacity;
+  z-index: 20;
+  display: none;
+  --cut: 30px;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - var(--cut)),
+    calc(100% - var(--cut)) 100%,
+    0 100%
+  );
+  box-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.25);
+}
+
+@media (min-width: 768px) {
+  .imageContainer {
+    display: block;
+  }
+}
+
+.imageContainer.isOn {
+  visibility: visible;
+}
+
+.imageSlide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  transform: translateY(-100%);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.imageSlide img {
+  object-fit: cover;
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: translateY(90%);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.ctaLink {
+  display: inline-flex;
+  margin-top: 30px;
+  text-decoration: none;
+  color: inherit;
+}

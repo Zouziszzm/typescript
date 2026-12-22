@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://statics.dev/schemas/component.schema.json",
+  "title": "StaticsComponentMetadata",
+  "description": "Metadata schema for Statics animation components",
+  "type": "object",
+  "required": [
+    "name",
+    "title",
+    "slug",
+    "category",
+    "description",
+    "version",
+    "compatibility",
+    "dependencies",
+    "files",
+    "preview"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "category": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9]\\d*)\\.(0|[1-9]\\d*)\\.(0|[1-9]\\d*)(?:-((?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*)(?:\\.(?:0|[1-9]\\d*|\\d*[a-zA-Z-][0-9a-zA-Z-]*))*))?(?:\\+([0-9a-zA-Z-]+(?:\\.[0-9a-zA-Z-]+)*))?$"
+    },
+    "compatibility": {
+      "type": "object",
+      "required": [
+        "framework",
+        "rendering",
+        "renderer",
+        "styling",
+        "animation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "framework": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["react", "next", "vue", "svelte"]
+          }
+        },
+        "rendering": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["client", "server"]
+          }
+        },
+        "renderer": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["three", "webgl", "canvas", "dom", "svg"]
+          }
+        },
+        "styling": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "tailwind",
+              "css",
+              "css-modules",
+              "styled-components",
+              "emotion",
+              "css-in-js"
+            ]
+          }
+        },
+        "animation": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "css",
+              "web-animations",
+              "gsap",
+              "framer-motion",
+              "react-three-fiber",
+              "none"
+            ]
+          }
+        }
+      }
+    },
+    "dependencies": {
+      "type": "object",
+      "required": ["production", "dev"],
+      "additionalProperties": false,
+      "properties": {
+        "production": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "dev": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["path", "type"],
+        "additionalProperties": false,
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "type": "string",
+            "enum": ["component", "style", "shader", "asset", "helper"]
+          }
+        }
+      }
+    },
+    "preview": {
+      "type": "object",
+      "required": ["type"],
+      "additionalProperties": false,
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": ["component", "iframe"]
+        }
+      }
+    },
+    "catalogue": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "preview": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "downloadable": {
+      "type": "boolean"
+    }
+  }
+}
+
